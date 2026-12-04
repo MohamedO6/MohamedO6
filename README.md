@@ -16,8 +16,6 @@ I'm **Mohamed Tamer**, an AI engineer and undergraduate researcher at **Zewail C
 
 I build machine-learning systems and investigate the ideas behind them, from data preparation and model training to evaluation and interactive applications. My interests span **deep learning, language models, NLP, computer vision, and learning from signals**.
 
-I care about experiments that explain *why* something works: strong baselines, ablation studies, multiple random seeds, and evaluation on unseen datasets.
-
 ## Selected work
 
 <table>
