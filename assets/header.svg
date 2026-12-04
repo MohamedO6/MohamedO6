@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="340" viewBox="0 0 1280 340" role="img" aria-labelledby="title desc">
+<title id="title">Mohamed Tamer — AI Engineer &amp; Researcher</title>
+<desc id="desc">Building systems. Testing ideas. A dark navy banner with an abstract connected network in teal and gold.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0c1726"/><stop offset="1" stop-color="#142c3b"/></linearGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#a7d7d5" opacity=".12"/></pattern>
+</defs>
+<rect width="1280" height="340" rx="20" fill="url(#bg)"/>
+<rect width="1280" height="340" rx="20" fill="url(#grid)"/>
+<rect x="64" y="58" width="34" height="4" rx="2" fill="#64dfcb"/>
+<text x="113" y="67" fill="#a8c4cb" font-family="Segoe UI,Arial,sans-serif" font-size="18" letter-spacing="3">MOHAMED TAMER</text>
+<text x="64" y="153" fill="#f1f7f7" font-family="Segoe UI,Arial,sans-serif" font-weight="700" font-size="53" letter-spacing="-1.2">AI Engineer &amp; Researcher</text>
+<text x="67" y="203" fill="#a8c4cb" font-family="Segoe UI,Arial,sans-serif" font-size="24">Building systems. Testing ideas.</text>
+<rect x="64" y="261" width="8" height="8" rx="4" fill="#64dfcb"/>
+<text x="85" y="273" fill="#b5cdd2" font-family="Segoe UI,Arial,sans-serif" font-size="17" letter-spacing=".7">ZEWAIL CITY  /  EGYPT</text>
+<g fill="none" stroke="#64dfcb">
+<circle cx="1080" cy="170" r="105" opacity=".13"/>
+<circle cx="1080" cy="170" r="70" opacity=".13"/>
+<g stroke-width="1.5" opacity=".4">
+<path d="M981 125L1041 83L1123 100L1170 174L1120 244L1030 250L981 125L1080 170L1123 100M1041 83L1080 170L1170 174M1080 170L1120 244M1080 170L1030 250M981 125L1170 174"/>
+</g></g>
+<g fill="#64dfcb"><circle cx="981" cy="125" r="6"/><circle cx="1041" cy="83" r="5"/><circle cx="1123" cy="100" r="6"/><circle cx="1170" cy="174" r="5"/><circle cx="1030" cy="250" r="5"/></g>
+<circle cx="1120" cy="244" r="6" fill="#e9be77"/>
+<circle cx="1080" cy="170" r="11" fill="#e9be77"/>
+<circle cx="1080" cy="170" r="20" fill="none" stroke="#e9be77" opacity=".25"/>
+</svg>
